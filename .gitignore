@@ -4,3 +4,4 @@ __pycache__/
 /script/
 /slurm/
 .env
+!data/text8/download.sh
